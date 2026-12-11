@@ -9,7 +9,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/v/vlmrun/vlmrun-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/v/vlmrun/vlmrun-${{ version }}.tar.gz
   sha256: 13a622fa2481b7a75d3f376987a9cecee874cdde1de181a6895b504a7094d16d
 
 build:
@@ -34,13 +34,13 @@ requirements:
     - opencv >=4.8.0
     - pandas
     - pillow ==11.3.0
-    - pydantic <3,>=2.5
+    - pydantic ==2.13.5
     - requests
     - rich ==14.3.4
     - tabulate
-    - tenacity
+    - tenacity ==9.1.4
     - tqdm
-    - typer >=0.9.0
+    - typer ==0.27.2
     - vlmrun-hub >=0.1.28
 
 tests:
@@ -68,5 +68,5 @@ about:
 
 extra:
   recipe-maintainers:
-    - rxm7706
     - pb01ka
+    - rxm7706
